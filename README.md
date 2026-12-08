@@ -45,7 +45,7 @@ Many students face questions like:
 ## 🌐 Live Website
 
 Live Demo:
-*(Add your Firebase hosting link here)*
+*https://gyantaa.onrender.com/*
 
 ---
 
